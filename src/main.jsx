@@ -12,7 +12,7 @@ import TourDetail from './pages/TourDetail.jsx'
 import Booking from './pages/Booking.jsx'
 import MyBookings from './pages/MyBookings.jsx'
 import DestinationDetails from './pages/DestinationDetails.jsx'
-import Payment from './pages/payment.jsx'
+import Payment from './pages/Payment.jsx'
 import Login from './pages/Login.jsx'
 import Register from './pages/Register.jsx'
 
